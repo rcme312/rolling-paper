@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>마음 한 장</title>
+<meta name="robots" content="noindex">
+<script>
+  // 없는 주소로 들어오면 첫 화면으로 보내요 (GitHub Pages 프로젝트 주소 기준)
+  var seg = location.pathname.split("/")[1];
+  var base = /\.github\.io$/.test(location.hostname) && seg ? "/" + seg + "/" : "/";
+  location.replace(base + location.search + location.hash);
+</script>
+</head>
+<body></body>
+</html>
