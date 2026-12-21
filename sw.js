@@ -2,7 +2,7 @@
    - 화면(HTML)과 사이트 파일: 인터넷이 되면 항상 새로 받고, 끊기면 저장해 둔 것으로 열어요.
    - 글꼴·이모지·도구 파일: 저장해 둔 것을 먼저 쓰고 뒤에서 새로 받아 둬요.
    - 롤링페이퍼 데이터(Supabase)는 저장하지 않아요. */
-const CACHE = "maeum-v4";
+const CACHE = "maeum-v5";
 const SHELL = ["./", "manifest.webmanifest", "icon.svg", "icon-192.png", "apple-touch-icon.png"];
 const CDN = /(^|\.)(cdn\.jsdelivr\.net|cdnjs\.cloudflare\.com|fonts\.googleapis\.com|fonts\.gstatic\.com)$/;
 

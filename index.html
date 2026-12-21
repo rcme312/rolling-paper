@@ -284,12 +284,12 @@ textarea.mini-input{height:auto;min-height:140px;padding:14px 16px;resize:none;l
 .sort-btn:hover{background:rgba(127,127,127,.1);color:var(--ink)}
 
 /* ---------- thanks ---------- */
-.thanks{margin-top:18px;border-radius:24px;background:var(--surface);padding:22px 22px 18px 26px;box-shadow:var(--shadow);position:relative;overflow:hidden;max-width:760px}
-.thanks::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--acc)}
-.thanks .hd{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
-.thanks .hd .tf{font-size:22px}
-.thanks p{white-space:pre-wrap;font-size:16px;line-height:1.7;margin-top:10px;color:var(--ink)}
-.thanks p.small{margin-top:12px;font-size:13px;color:var(--ink-3);line-height:1.5}
+.thanks{margin-top:18px;border-radius:24px;background:var(--surface);padding:18px 20px 20px;box-shadow:var(--shadow);max-width:760px}
+.thanks .hd{display:flex;align-items:center;gap:12px}
+.thanks .hd .ic{width:40px;height:40px;border-radius:50%;font-size:22px}
+.thanks .hd b{display:block;font-size:15.5px;font-weight:700;letter-spacing:-.02em}
+.thanks .hd .s{display:block;font-size:13px;color:var(--ink-3);margin-top:1px}
+.thanks>p{white-space:pre-wrap;font-size:16px;line-height:1.7;margin-top:14px;color:var(--ink)}
 
 /* ---------- locked ---------- */
 .lock-card{margin-top:22px;background:var(--surface);border-radius:24px;padding:40px 22px 30px;text-align:center;box-shadow:var(--shadow)}
@@ -307,42 +307,42 @@ textarea.mini-input{height:auto;min-height:140px;padding:14px 16px;resize:none;l
 .lock-card .h2{margin-top:20px}
 .mine-t{margin:32px 0 0 4px}
 
-/* ---------- home ---------- */
-.home .h1{font-size:clamp(28px,7.8vw,40px);line-height:1.25}
-.home .desc{font-size:16px;margin-top:14px}
-.h-copy{padding-top:20px}
-.h-occ{margin-top:40px}
-.section{margin-top:40px}
-.sec-h{font-size:clamp(23px,6vw,26px);font-weight:700;letter-spacing:-.03em;line-height:1.35}
-.sec-p{font-size:15.5px;color:var(--ink-2);margin-top:10px;line-height:1.65}
-.moment{margin-top:72px}
-.moment .vis{margin-top:24px}
-/* 실제 화면 그대로 보여 주는 미리보기 */
-.shot{position:relative;border-radius:28px;overflow:hidden;background:var(--bg);max-height:600px;pointer-events:none;user-select:none;
-  box-shadow:0 0 0 1px var(--line),0 24px 60px rgba(0,0,0,.06);-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
-.shot .cover .top{height:52px;padding:0 20px}
-.shot .cover .in{padding:0 20px 22px}
-.shot .cover .big-em{font-size:84px;right:16px;top:-4px}
-.shot .cover .to{font-size:14px;margin-top:4px}
-.shot .cover .nm{font-size:32px;padding-right:96px}
-.shot .cover .tt{font-size:15.5px;padding-right:90px;margin-top:6px}
-.shot .cover .ppl{margin-top:14px;font-size:13px}
-.shot .cover .meta{margin-top:16px}
-.shot .cpill{height:32px;font-size:13px}
-.shot .toolbar{position:static;margin:0;padding:10px 14px 0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none}
-.shot .tab{height:36px;font-size:14px}
-.shot .wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px 14px 0;columns:auto}
-.shot .wall>div{display:flex;flex-direction:column;gap:10px}
-.shot .wall .paper{margin:0;padding:14px 14px 8px;border-radius:16px}
-.shot .wall .paper .body{font-size:13.5px}
-.shot .wall .paper.f-pen .body{font-size:22px}
-.shot .wall .paper.f-cute .body{font-size:16px}
-.shot .wall .paper.f-serif .body{font-size:14px}
-.shot .wall .paper .from{font-size:12px}
-.shot .wall .paper.f-pen .from{font-size:18px}
-.shot .wall .paper .stk{font-size:26px;top:-10px}
-.shot .wall .paper .media{margin:-4px -4px 10px}
-.shot .like{height:26px}
+/* ---------- home (landing) ---------- */
+.my-btn{height:36px;padding:0 12px;border-radius:12px;background:var(--surface);box-shadow:var(--shadow);font-size:14px;font-weight:600;color:var(--ink-2);display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.my-btn b{color:var(--acc-text);font-variant-numeric:tabular-nums}
+.top-r{display:flex;align-items:center;gap:6px}
+.hero{padding-top:36px;text-align:center}
+.hero h1{font-size:clamp(28px,9vw,44px);line-height:1.2;font-weight:700;letter-spacing:-.04em}
+.hero .lede{font-size:17px;color:var(--ink-2);margin-top:16px;line-height:1.6}
+.hero .a1{animation:rise .7s var(--ease) both}
+.hero .a2{animation:rise .7s .08s var(--ease) both}
+.hero-btn{display:none}
+/* 첫 화면: 메시지가 하나씩 도착하는 실제 롤링페이퍼 */
+.hero-shot{position:relative;margin:36px auto 0;max-width:1040px;border-radius:28px;overflow:hidden;background:var(--bg);text-align:left;max-height:560px;pointer-events:none;user-select:none;
+  box-shadow:0 0 0 1px var(--line),0 30px 80px rgba(0,0,0,.08);-webkit-mask-image:linear-gradient(#000 76%,transparent);mask-image:linear-gradient(#000 76%,transparent);animation:rise .9s .16s var(--ease) both}
+.hero-shot{--hp:20px}
+.hero-shot .hs{padding:0 var(--hp)}
+.hero-shot .cover{margin:0 calc(-1 * var(--hp));padding:0 var(--hp)}
+.hero-shot .cover .in{padding-bottom:24px}
+.hero-shot .toolbar{position:static;margin:0;padding:10px 0 0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.hero-shot .wall .paper{opacity:0}
+.hero-shot .wall .paper.in{animation:popIn .55s var(--ease) both}
+.sec{margin-top:88px}
+.sec-h{font-size:clamp(24px,6.6vw,28px);font-weight:700;letter-spacing:-.035em;line-height:1.32}
+.sec-p{font-size:16px;color:var(--ink-2);margin-top:12px;line-height:1.65}
+.sec .occ{margin-top:24px}
+.sec .lists{margin-top:24px}
+.sec .lists .section:first-child{margin-top:0}
+.section{margin-top:28px}
+.moment .vis{margin-top:28px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.in{opacity:1;transform:none}
+/* 꾸미기 체험 */
+.deco{border-radius:28px;background:var(--bg);box-shadow:0 0 0 1px var(--line),0 24px 60px rgba(0,0,0,.06);padding:20px 18px 22px}
+.deco .paper{min-height:132px;transition:background .3s var(--ease),color .3s}
+.deco .lbl{margin:20px 0 10px 2px;font-size:14px}
+.deco .stickers{grid-template-columns:repeat(9,minmax(0,1fr))}
+.deco .seg button{height:40px}
 /* 발표 모드 미리보기 */
 .pv-present{position:relative;border-radius:24px;overflow:hidden;background:var(--cover);color:var(--cover-ink);padding:18px 18px 14px;display:flex;flex-direction:column;align-items:center;pointer-events:none;user-select:none}
 .pv-bar{position:absolute;left:0;right:0;top:0;height:3px}
@@ -361,7 +361,7 @@ textarea.mini-input{height:auto;min-height:140px;padding:14px 16px;resize:none;l
 .pv-count{font-size:12.5px;font-weight:700;opacity:.7;margin-top:8px;font-variant-numeric:tabular-nums}
 .pbtn.sm{width:32px;height:32px;flex:none}
 .pbtn.sm svg{width:16px;height:16px}
-.faq{background:var(--surface);border-radius:24px;box-shadow:var(--shadow);padding:2px 8px;margin-top:20px}
+.faq{background:var(--surface);border-radius:24px;box-shadow:var(--shadow);padding:2px 8px;margin-top:24px}
 .faq details{border-bottom:1px solid var(--line)}
 .faq details:last-child{border-bottom:0}
 .faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 10px;font-size:15.5px;font-weight:600;border-radius:14px}
@@ -369,13 +369,20 @@ textarea.mini-input{height:auto;min-height:140px;padding:14px 16px;resize:none;l
 .faq summary .chev{transition:transform .28s var(--ease);transform:rotate(90deg)}
 .faq details[open] summary .chev{transform:rotate(-90deg)}
 .faq p{padding:0 10px 18px;font-size:14.5px;color:var(--ink-2);line-height:1.7;margin-top:-6px;animation:fadeDown .3s var(--ease)}
-.site-foot{margin-top:64px;padding-top:20px;border-top:1px solid var(--line)}
+.closing{margin-top:112px;text-align:center}
+.closing h2{font-size:clamp(28px,8vw,36px);font-weight:700;letter-spacing:-.04em;line-height:1.25}
+.closing p{font-size:16px;color:var(--ink-2);margin-top:12px}
+.site-foot{margin-top:96px;padding-top:24px;border-top:1px solid var(--line)}
+.site-foot .brand{font-size:15px;gap:8px;margin-bottom:10px}
+.site-foot .brand i{width:22px;height:22px;border-radius:7px}
+.site-foot .brand i b{transform:scale(.8)}
 .foot-links{display:flex;flex-wrap:wrap;gap:2px 4px;margin-left:-8px}
 .foot-links button{font-size:13.5px;font-weight:600;color:var(--ink-3);padding:8px 8px;border-radius:10px}
 .foot-links button:hover{color:var(--ink);background:rgba(127,127,127,.1)}
+.foot-note{padding:4px 0 8px;font-size:12.5px;color:var(--ink-4);line-height:1.6}
 .move-btn{display:flex;align-items:center;justify-content:center;gap:6px;margin:10px auto 0;font-size:14px;font-weight:600;color:var(--ink-3);padding:10px 12px;border-radius:12px}
 .move-btn:hover{color:var(--ink);background:rgba(127,127,127,.1)}
-.foot-note{padding:4px 0 8px;font-size:12.5px;color:var(--ink-4);line-height:1.6}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 /* ---------- doc ---------- */
 .doc{padding:12px 0 48px;max-width:680px}
 .doc .h1{font-size:clamp(28px,6.4vw,36px)}
@@ -393,27 +400,37 @@ textarea.mini-input{height:auto;min-height:140px;padding:14px 16px;resize:none;l
 .report-link{display:block;margin:14px auto 0;font-size:13.5px;font-weight:600;color:var(--ink-3);padding:8px 12px;border-radius:10px}
 .report-link:hover{color:var(--red)}
 @media(min-width:960px){
-  .home .col{max-width:1080px;padding:0 40px}
-  .home-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr auto;grid-template-areas:"copy board" "occ board" "lists lists";column-gap:72px;align-items:start;padding-top:40px}
-  .h-copy{grid-area:copy;padding-top:28px}
-  .h-occ{grid-area:occ;margin-top:44px}
-  .h-lists{grid-area:lists;margin-top:24px}
-  .home-top .m-board{grid-area:board;margin-top:0}
-  .m-board .m-text{display:none}
-  .m-board .vis{margin-top:0}
-  .home .h1{font-size:48px;line-height:1.2}
-  .home .desc{font-size:17.5px;margin-top:18px}
+  .home .col{max-width:1120px;padding:0 48px}
+  .hero{padding-top:72px}
+  .hero h1{font-size:76px;line-height:1.14}
+  .hero .lede{font-size:21px;margin-top:22px}
+  .hero-btn{display:inline-flex;width:auto;height:58px;padding:0 32px;font-size:18px;border-radius:18px;margin-top:36px}
+  .hero-shot{margin-top:64px;max-height:780px;border-radius:32px}
+  .hero-shot{--hp:36px}
+  .hero-shot .wall{columns:4;column-gap:16px}
   .home .cta-bar{display:none}
   .home .lists{display:grid;grid-template-columns:repeat(auto-fit,minmax(400px,1fr));gap:0 20px}
-  .moment{margin-top:128px}
-  .moment.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:72px;align-items:center}
+  .sec{margin-top:168px}
+  .sec .occ{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:36px}
+  .sec .occ button{height:76px;padding:0 20px;font-size:17px}
+  .sec .occ button .tf{font-size:32px}
+  .sec-h{font-size:44px;line-height:1.24}
+  .sec-p{font-size:18.5px;margin-top:18px}
+  .moment.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:88px;align-items:center}
   .moment.split .vis{margin-top:0}
-  .sec-h{font-size:34px;line-height:1.3}
-  .sec-p{font-size:17px;margin-top:14px}
-  .faq-wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:start}
+  .moment.split.flip .m-text{order:2}
+  .faq-wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
   .faq-wrap .faq{margin-top:0}
-  .site-foot{margin-top:96px}
+  .closing{margin-top:200px}
+  .closing h2{font-size:56px;line-height:1.2}
+  .closing p{font-size:19px;margin-top:16px}
+  .site-foot{margin-top:160px}
+  /* 롤링페이퍼 화면: 하단 버튼을 띄워서 카드를 가리지 않게 */
+  .board-view .cta-bar{background:none;pointer-events:none;padding-bottom:28px}
+  .board-view .cta-in{max-width:380px}
+  .board-view .cta-in .btn{pointer-events:auto;box-shadow:0 12px 32px rgba(0,0,0,.18)}
 }
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
 .cov-ic{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;flex:none;font-size:24px}
 
 /* ---------- done ---------- */
@@ -595,7 +612,8 @@ textarea.mini-input{height:auto;min-height:140px;padding:14px 16px;resize:none;l
   @page{margin:12mm}
   body{background:#fff!important}
   .no-print,.toolbar,.cta-bar,.like,#layer,.toast,.cover .top,.banner,#confetti{display:none!important}
-  .cover,.paper,.thanks::before{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .cover,.paper{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .rv,.hero-shot .wall .paper{opacity:1!important;transform:none!important}
   .cover{border-radius:20px}
   .view{animation:none!important}
   .wall{columns:3!important}
@@ -1070,6 +1088,7 @@ function viewHome() {
   applyTheme("blue"); setThemeColor(bgColor());
   const mine = myBoards(), mineIds = new Set(mine.map(b => b.id));
   const joinIds = [...new Set([...joined(), ...Object.keys(store.get("rp_keys", {})).filter(k => myKeys(k).length)])].filter(id => !mineIds.has(id));
+  const nMy = mine.length + joinIds.length;
   const rowSk = n => Array.from({ length: n }, () => `<div class="row"><div class="sk" style="width:44px;height:44px;border-radius:14px"></div><div class="grow"><div class="sk" style="width:60%;height:16px"></div><div class="sk" style="width:40%;height:13px;margin-top:8px"></div></div></div>`).join("");
   const faqs = [
     ["정말 가입 없이 쓸 수 있나요?", "네, 모든 기능이 무료예요. 롤링페이퍼를 만든 사람은 관리 링크로, 메시지를 쓴 사람은 이 기기에 저장된 열쇠로 자기 메시지를 고치거나 지울 수 있어요."],
@@ -1078,49 +1097,56 @@ function viewHome() {
     ["나쁜 말이 올라오면 어떡하나요?", "심한 욕설은 처음부터 남길 수 없어요. 만든 사람은 어떤 메시지든 지울 수 있고, 누구나 메시지를 신고할 수 있어요."],
     ["언제까지 남아 있나요?", "만든 사람이 지우기 전까지 남아 있어요. 인쇄하거나 PDF로 저장해 오래 간직할 수도 있어요."]
   ];
-  const lists = mine.length || joinIds.length ? `<div class="h-lists"><div class="lists">
-      ${mine.length ? `<div class="section"><h2 class="sec-t">내가 만든 롤링페이퍼</h2><div class="card" id="mine-list">${rowSk(Math.min(mine.length, 3))}</div></div>` : ""}
-      ${joinIds.length ? `<div class="section"><h2 class="sec-t">참여한 롤링페이퍼</h2><div class="card" id="join-list">${rowSk(Math.min(joinIds.length, 3))}</div></div>` : ""}
-      </div><button class="move-btn" id="move">${I.phone}다른 기기로 옮기기</button></div>` : "";
+  const lists = nMy ? `<section class="sec" id="my"><h2 class="sec-h">내 롤링페이퍼</h2><div class="lists">
+      ${mine.length ? `<div class="section"><h3 class="sec-t">내가 만든 롤링페이퍼</h3><div class="card" id="mine-list">${rowSk(Math.min(mine.length, 3))}</div></div>` : ""}
+      ${joinIds.length ? `<div class="section"><h3 class="sec-t">참여한 롤링페이퍼</h3><div class="card" id="join-list">${rowSk(Math.min(joinIds.length, 3))}</div></div>` : ""}
+      </div><button class="move-btn" id="move">${I.phone}다른 기기로 옮기기</button></section>` : "";
   app.innerHTML = `<div class="view home">
-    <div class="col"><div class="top"><div class="brand"><i><b></b></i>마음 한 장</div>${DEMO ? '<span class="badge">체험 모드</span>' : ""}</div></div>
+    <div class="col"><div class="top"><div class="brand"><i><b></b></i>마음 한 장</div>
+      <div class="top-r">${DEMO ? '<span class="badge">체험 모드</span>' : ""}${nMy ? `<button class="my-btn" id="go-my">내 롤링페이퍼 <b>${nMy}</b></button>` : ""}</div></div></div>
     <div class="col flex1">
-      <div class="home-top">
-        <div class="h-copy">
-          <h1 class="h1">롤링페이퍼,<br>링크 하나로 모아요</h1>
-          <p class="desc">단톡방에 링크를 올리면 친구들이 가입 없이 메시지를 남겨요. 정한 날에 받는 사람과 함께 열어 봐요.</p>
-        </div>
-        ${lists}
-        <div class="h-occ"><h2 class="sec-t">어떤 날을 위한 롤링페이퍼인가요?</h2>
-          <div class="occ">${OCCASIONS.map(o => `<button data-occ="${o.k}">${tf(o.e)}<span>${o.name}</span></button>`).join("")}</div>
-        </div>
-        <section class="moment m-board">
-          <div class="m-text"><h2 class="sec-h">이렇게 한 장에 모여요</h2><p class="sec-p">카드 색과 글씨체를 고르고, 사진이나 손그림도 붙일 수 있어요.</p></div>
-          <div class="vis">${boardShot()}</div>
-        </section>
-      </div>
-      <section class="moment split">
-        <div class="m-text"><h2 class="sec-h">정한 날, 한꺼번에 열려요</h2><p class="sec-p">열리기 전에는 받는 사람도, 쓴 사람도 다른 메시지를 볼 수 없어요. 받는 사람만 보게 할 수도 있어요.</p></div>
-        <div class="vis">${lockShot()}</div>
+      <section class="hero">
+        <h1 class="a1">롤링페이퍼,<br>링크 하나로 모아요</h1>
+        <p class="lede a2">단톡방에 링크를 올리면<br>친구들이 가입 없이 메시지를 남겨요.</p>
+        <button class="btn hero-btn a2" id="start2">롤링페이퍼 만들기</button>
+        ${heroShot()}
       </section>
-      <section class="moment split">
+      ${lists}
+      <section class="sec">
+        <h2 class="sec-h">어떤 날을 위한<br>롤링페이퍼인가요?</h2>
+        <p class="sec-p">고르면 어울리는 테마와 제목을 먼저 골라 드려요.</p>
+        <div class="occ">${OCCASIONS.map(o => `<button data-occ="${o.k}">${tf(o.e)}<span>${o.name}</span></button>`).join("")}</div>
+      </section>
+      <section class="sec moment split">
+        <div class="m-text"><h2 class="sec-h">카드 색부터<br>손글씨까지</h2><p class="sec-p">글씨체 4가지, 카드 색 8가지, 스티커 32개 중에 골라요. 사진을 붙이거나 직접 그려서 남길 수도 있어요. 아래에서 직접 눌러 보세요.</p></div>
+        <div class="vis rv">${decoDemo()}</div>
+      </section>
+      <section class="sec moment split flip">
+        <div class="m-text"><h2 class="sec-h">정한 날,<br>한꺼번에 열려요</h2><p class="sec-p">열리기 전에는 받는 사람도, 쓴 사람도 다른 메시지를 볼 수 없어요. 받는 사람만 보게 할 수도 있어요.</p></div>
+        <div class="vis rv">${lockShot()}</div>
+      </section>
+      <section class="sec moment split">
         <div class="m-text"><h2 class="sec-h">송별회 화면에<br>크게 띄워요</h2><p class="sec-p">발표 모드로 한 장씩 넘겨 보세요. 다 모이면 인쇄하거나 PDF로 간직할 수 있어요.</p></div>
-        <div class="vis">${presentShot()}</div>
+        <div class="vis rv">${presentShot()}</div>
       </section>
-      <section class="moment faq-wrap"><h2 class="sec-h">자주 묻는 질문</h2>
+      <section class="sec faq-wrap"><h2 class="sec-h">자주 묻는 질문</h2>
         <div class="faq">${faqs.map(([q, a]) => `<details><summary>${esc(q)}${I.chev}</summary><p>${esc(a)}</p></details>`).join("")}</div>
       </section>
+      <section class="closing"><h2>행사 전에<br>링크부터 보내 두세요</h2><p>만드는 데 1분이면 충분해요.</p><button class="btn hero-btn" id="start3">롤링페이퍼 만들기</button></section>
       <footer class="site-foot">
+        <div class="brand"><i><b></b></i>마음 한 장</div>
         <div class="foot-links"><button data-doc="terms">이용약관</button><button data-doc="privacy"><b>개인정보처리방침</b></button><button id="fb">의견 보내기</button></div>
         <p class="foot-note">이모지 토스페이스 © Viva Republica</p>
       </footer>
       <div class="cta-bar"><div class="cta-in"><button class="btn" id="start">롤링페이퍼 만들기</button></div></div>
     </div></div>`;
-  $("#start").onclick = () => go(newUrl());
+  $$("#start,#start2,#start3").forEach(b => b.onclick = () => go(newUrl()));
   $$("[data-occ]").forEach(b => b.onclick = () => { haptic(); go(newUrl() + "&o=" + b.dataset.occ); });
   $$("[data-doc]").forEach(b => b.onclick = () => go(`${location.pathname}?${b.dataset.doc}${DEMO_Q}`));
   $("#fb").onclick = feedbackSheet;
+  const gm = $("#go-my"); if (gm) gm.onclick = () => $("#my").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
   const mv = $("#move"); if (mv) mv.onclick = transferSheet;
+  playHero(); bindDeco(); tickLock(); reveal();
   const ids = [...mine.map(b => b.id), ...joinIds];
   if (!ids.length) return;
   rpc("rp_board_summaries", { p_ids: ids.slice(0, 100) }).then(list => {
@@ -1146,7 +1172,7 @@ function viewHome() {
   }).catch(() => { $$("#mine-list,#join-list").forEach(el => el.innerHTML = '<p class="small" style="padding:14px">목록을 불러오지 못했어요</p>'); });
 }
 
-/* 홈 미리보기 — 실제 화면과 같은 부품으로 그려요 */
+/* ---------- 홈 미리보기: 실제 화면과 같은 부품으로 그려요 ---------- */
 const DOODLE = "data:image/svg+xml," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><g fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path d="M160 170c-30-20-68-46-72-80-3-24 12-42 33-43 17-1 30 10 38 26 7-17 21-29 39-28 21 1 35 19 32 42-4 33-40 60-70 83z" stroke="#F04452" stroke-width="7"/>
   <path d="M60 46l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z" stroke="#FFB400" stroke-width="5.5"/>
@@ -1156,30 +1182,92 @@ const SAMPLE = [
   { color: "blue", font: "pen", body: "선배 덕분에 축제 무사히 끝냈어요", author: "도윤", media: "x.png", likes: 8 },
   { color: "white", font: "serif", body: "늘 먼저 웃어 줘서 고마웠어요. 어디서든 잘 지내요.", author: null, likes: 5 },
   { color: "green", font: "cute", body: "밥 사 주기로 한 거 잊지 마요!!", author: "하은", sticker: "🍀", likes: 9 },
+  { color: "navy", font: "sans", body: "선배가 만든 축제 포스터, 아직도 제 폰 배경이에요", author: "민재", sticker: "✨", likes: 7 },
   { color: "red", font: "sans", body: "회의 끝나고 같이 먹은 떡볶이 생각날 거예요", author: "서준", likes: 3 },
-  { color: "purple", font: "pen", body: "졸업 축하해요 선배", author: "유나", sticker: "💐", likes: 6 }
+  { color: "purple", font: "pen", body: "졸업 축하해요 선배", author: "유나", sticker: "💐", likes: 6 },
+  { color: "yellow", font: "serif", body: "새로운 곳에서도 지금처럼 빛나길 바라요.", author: null, likes: 4 }
 ];
-function boardShot() {
-  const card = m => paperHTML(m, { static: true, likes: true, preview: m.media ? DOODLE : null });
-  return `<div class="shot" inert aria-hidden="true">
+const samplePeople = list => {
+  const names = [...new Set(list.map(m => m.author).filter(Boolean))], anon = list.filter(m => !m.author).length;
+  if (!list.length) return `<span class="tx">첫 메시지를 기다리고 있어요</span>`;
+  const av = [...names.slice(0, 4).map(n => `<span class="av">${esc([...n][0])}</span>`), ...(names.length < 4 && anon ? ['<span class="av">?</span>'] : [])].join("");
+  const more = Math.max(0, names.length - 2);
+  const tx = names.length ? `${names.slice(0, 2).join(", ")}${more ? ` 외 ${more}명` : ""}${anon ? ` · 익명 ${anon}` : ""}` : `익명 ${anon}`;
+  return `<span class="avs">${av}</span><span class="tx">${tx}</span>`;
+};
+function heroShot() {
+  return `<div class="hero-shot" id="hero-shot" inert aria-hidden="true"><div class="hs">
     <div class="cover"><div class="top"><span class="icon-btn">${I.back}</span><div class="acts"><span class="icon-btn">${I.share}</span><span class="icon-btn">${I.more}</span></div></div>
       <div class="in">${tf("🎓", "big-em")}<p class="to">To.</p><p class="nm">민서 선배</p><p class="tt">졸업 진심으로 축하드려요</p>
-        <div class="ppl"><span class="avs"><span class="av">지</span><span class="av">도</span><span class="av">하</span><span class="av">서</span></span><span class="tx">지수, 도윤 외 9명 · 익명 3</span></div>
-        <div class="meta"><span class="cpill">${I.msg}<span>메시지 <b>14</b></span></span><span class="cpill">${I.heartF}<span>좋아요 <b>51</b></span></span></div></div></div>
-    <div class="toolbar"><div class="in"><div class="tabs"><span class="tab on">전체<b>14</b></span><span class="tab">사진<b>2</b></span><span class="sort-btn">${I.sort}오래된 순</span></div>
-      <div class="tb-acts"><span class="icon-btn">${I.search}</span><span class="icon-btn">${I.list}</span></div></div></div>
-    <div class="wall"><div>${[0, 2, 4].map(i => card(SAMPLE[i])).join("")}</div><div>${[1, 3, 5].map(i => card(SAMPLE[i])).join("")}</div></div>
+        <div class="ppl" id="hs-ppl">${samplePeople([])}</div>
+        <div class="meta"><span class="cpill">${I.msg}<span>메시지 <b id="hs-n">0</b></span></span><span class="cpill">${I.heartF}<span>좋아요 <b id="hs-l">0</b></span></span></div></div></div>
+    <div class="toolbar"><div class="in"><div class="tabs"><span class="tab on">전체<b id="hs-t">0</b></span><span class="sort-btn">${I.sort}오래된 순</span></div>
+      <div class="tb-acts"><span class="icon-btn">${I.search}</span><span class="icon-btn">${I.list}</span><span class="icon-btn" id="hs-pr">${I.screen}</span></div></div></div>
+    <div class="wall">${SAMPLE.map((m, i) => paperHTML(m, { static: true, likes: true, preview: m.media ? DOODLE : null, cls: "", style: "" }).replace('<div class="paper', `<div data-i="${i}" class="paper`)).join("")}</div>
+  </div></div>`;
+}
+function playHero() {
+  const root = $("#hero-shot"); if (!root) return;
+  const wall = $(".wall", root);
+  // 메시지 벽이 화면에 보일 때 시작해요 (데스크톱에선 스크롤해야 보여요)
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); runHero(root); } }, { rootMargin: "0px 0px -12% 0px" });
+    io.observe(wall); cleanup.push(() => io.disconnect());
+  } else runHero(root);
+}
+function runHero(root) {
+  const cards = $$(".wall .paper", root).map(c => { const r = c.getBoundingClientRect(); return { c, y: r.top, x: r.left }; });
+  cards.sort((a, b) => (Math.abs(a.y - b.y) < 60 ? a.x - b.x : a.y - b.y));
+  const shown = [], quick = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const timers = cards.map(({ c }, k) => setTimeout(() => {
+    c.classList.add("in"); shown.push(SAMPLE[+c.dataset.i]);
+    const n = $("#hs-n", root); if (!n) return;
+    n.textContent = $("#hs-t", root).textContent = shown.length;
+    $("#hs-l", root).textContent = shown.reduce((a, m) => a + (m.likes || 0), 0);
+    $("#hs-ppl", root).innerHTML = samplePeople(shown);
+  }, quick ? 0 : 500 + k * 340));
+  cleanup.push(() => timers.forEach(clearTimeout));
+}
+function decoDemo() {
+  const m = SAMPLE[1];
+  return `<div class="deco" id="deco">
+    <div id="deco-pv">${paperHTML({ ...m, media: null, sticker: "🫶" }, { static: true })}</div>
+    <p class="lbl">카드 색</p>
+    <div class="swatches">${COLORS.map(c => `<button class="sw c-${c} ${c === m.color ? "on" : ""}" data-dc="${c}" aria-label="${COLOR_NAMES[c]}" aria-pressed="${c === m.color}"></button>`).join("")}</div>
+    <p class="lbl">글씨체</p>
+    <div class="seg">${FONTS.map(([k, n]) => `<button data-df="${k}" class="f-${k} ${k === m.font ? "on" : ""}" aria-pressed="${k === m.font}">${n}</button>`).join("")}</div>
+    <p class="lbl">스티커</p>
+    <div class="stickers">${STICKERS.slice(0, 9).map(e => `<button data-ds="${esc(e)}" class="${e === "🫶" ? "on" : ""}" aria-label="스티커 ${esc(e)}">${tf(e)}</button>`).join("")}</div>
   </div>`;
 }
+function bindDeco() {
+  const root = $("#deco"); if (!root) return;
+  const st = { ...SAMPLE[1], media: null, sticker: "🫶" };
+  const draw = () => { $("#deco-pv", root).innerHTML = paperHTML(st, { static: true }); };
+  const pick = (attr, key) => $$(`[data-${attr}]`, root).forEach(b => b.onclick = () => {
+    st[key] = b.dataset[attr]; haptic();
+    $$(`[data-${attr}]`, root).forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); });
+    draw();
+  });
+  pick("dc", "color"); pick("df", "font"); pick("ds", "sticker");
+}
 function lockShot() {
-  const at = new Date(); at.setDate(at.getDate() + 3); at.setHours(19, 0, 0, 0);
-  const left = at - Date.now(), d = Math.floor(left / 864e5), h = Math.floor(left / 36e5) % 24, mi = Math.floor(left / 6e4) % 60;
   return `<div class="lock-card" style="margin:0" aria-hidden="true">
     <div class="env"><div class="p p1"></div><div class="p p2"></div><div class="front"><div class="seal">${I.heartF}</div></div></div>
-    <div class="cd">${[[d, "일"], [pad2(h), "시간"], [pad2(mi), "분"], ["00", "초"]].map(([v, u]) => `<div><b>${v}</b><span>${u}</span></div>`).join("")}</div>
-    <p class="h2">${esc(fmtWhen(at.toISOString()))}에 열려요</p>
+    <div class="cd" id="lk-cd"></div>
+    <p class="h2" id="lk-when"></p>
     <p class="desc" style="margin-top:8px">지금까지 메시지 <b>14</b>개가 모였어요.</p>
   </div>`;
+}
+function tickLock() {
+  const cd = $("#lk-cd"); if (!cd) return;
+  const at = new Date(); at.setDate(at.getDate() + 3); at.setHours(19, 0, 0, 0);
+  $("#lk-when").textContent = `${fmtWhen(at.toISOString())}에 열려요`;
+  const draw = () => {
+    const left = Math.max(0, at - Date.now()), d = Math.floor(left / 864e5), h = Math.floor(left / 36e5) % 24, mi = Math.floor(left / 6e4) % 60, se = Math.floor(left / 1e3) % 60;
+    cd.innerHTML = [[d, "일"], [pad2(h), "시간"], [pad2(mi), "분"], [pad2(se), "초"]].map(([v, u]) => `<div><b>${v}</b><span>${u}</span></div>`).join("");
+  };
+  draw(); const t = setInterval(draw, 1000); cleanup.push(() => clearInterval(t));
 }
 function presentShot() {
   return `<div class="pv-present" aria-hidden="true" style="--cover:#171E38;--cover-ink:#FFFFFF;--cover-chip:rgba(255,255,255,.12)">
@@ -1189,6 +1277,13 @@ function presentShot() {
     <div class="pv-ctrl"><span class="pbtn">${I.left}</span><span class="pbtn main">${I.pause}</span><span class="pbtn">${I.right}</span></div>
     <div class="pv-count">3 / 14</div>
   </div>`;
+}
+/* 화면에 들어올 때 한 번만 살짝 떠오르기 */
+function reveal() {
+  const els = $$(".rv"); if (!els.length) return;
+  if (!("IntersectionObserver" in window)) return els.forEach(e => e.classList.add("in"));
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px", threshold: .12 });
+  els.forEach(e => io.observe(e)); cleanup.push(() => io.disconnect());
 }
 
 /* ============================================================
@@ -1566,7 +1661,7 @@ function viewBoard(id) {
       ? (b.can_view ? `<button class="btn" id="reply">${b.thanks ? "답장 고치기" : "답장 남기기"}</button>` : `<button class="btn" disabled>${esc(fmtWhen(b.reveal_at))}에 열려요</button>`)
       : b.closed ? `<button class="btn" disabled>메시지 받기가 마감됐어요</button>`
       : `<button class="btn" id="write">${mine.length ? "메시지 하나 더 남기기" : "메시지 남기기"}</button>`;
-    app.innerHTML = `<div class="view" style="${S.rendered ? "animation:none" : ""}">
+    app.innerHTML = `<div class="view board-view" style="${S.rendered ? "animation:none" : ""}">
       <header class="cover"><div class="col wide"><div class="top"><button class="icon-btn" id="home" aria-label="홈">${I.back}</button>
           <div class="acts"><button class="icon-btn" id="shr" aria-label="공유">${I.share}</button><button class="icon-btn" id="more" aria-label="더보기">${I.more}</button></div></div>
         <div class="in">${tf(o.e, "big-em")}
@@ -1592,7 +1687,7 @@ function viewBoard(id) {
     if (!b.revealed && b.reveal_at) { countdown(); tick = setInterval(countdown, 1000); }
     if (b.can_view && b.revealed && !b.is_admin && b.count > 0 && (b.reveal_at || b.is_recipient) && !store.get("rp_seen", {})[id]) ceremony();
   }
-  const thanksHTML = b => `<div class="thanks"><div class="hd">${tf("💌")}<span>${esc(b.recipient)}의 답장</span></div><p>${esc(b.thanks)}</p>${b.thanks_at ? `<p class="small">${esc(fmtStamp(b.thanks_at))}</p>` : ""}</div>`;
+  const thanksHTML = b => `<div class="thanks"><div class="hd"><span class="ic">${tf("💌")}</span><span class="grow"><b>${esc(b.recipient)}의 답장</b>${b.thanks_at ? `<span class="s">${esc(fmtStamp(b.thanks_at))}</span>` : ""}</span></div><p>${esc(b.thanks)}</p></div>`;
   const searchHTML = () => `<div class="searchbar">${I.search}<input id="q" type="search" placeholder="이름이나 내용으로 찾기" value="${esc(S.q)}" aria-label="메시지 검색" enterkeyhint="search"></div>`;
   function peopleHTML() {
     const l = liveMsgs(); if (!l.length) return "";
