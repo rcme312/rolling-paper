@@ -102,7 +102,7 @@ h1,h2,h3{letter-spacing:-.03em}
 .sec-t,.lbl,.mine-t{font-size:15px;font-weight:700;color:var(--ink-2);margin:0 0 12px 4px}
 
 /* ---------- buttons ---------- */
-.cta-bar{position:sticky;bottom:0;margin-top:auto;padding:12px 0 calc(16px + env(safe-area-inset-bottom));z-index:6;background:linear-gradient(to top,var(--bg) 70%,transparent)}
+.cta-bar{position:sticky;bottom:0;margin-top:auto;padding:12px 0 calc(16px + env(safe-area-inset-bottom));z-index:9;background:linear-gradient(to top,var(--bg) 70%,transparent)}
 .cta-in{max-width:560px;margin:0 auto;display:flex;gap:8px}
 .cta-in>*{flex:1}
 .btn{height:56px;border-radius:16px;background:var(--acc);color:#fff;font-size:17px;font-weight:600;letter-spacing:-.01em;width:100%;
@@ -328,7 +328,7 @@ textarea.mini-input{height:auto;min-height:140px;padding:14px 16px;resize:none;l
 .cover.al-c .to{margin-top:12px}
 .cover.al-c .nm,.cover.al-c .tt{padding-right:0}
 .cover.al-c .ppl,.cover.al-c .meta{justify-content:center}
-.cover.ph .in{padding-top:clamp(24px,8vw,84px)}
+.cover.ph .in{padding-top:min(clamp(24px,8vw,84px),8vh)}
 .cover.ph .av{box-shadow:0 0 0 1.5px rgba(255,255,255,.5);text-shadow:none}
 .cpill{height:34px;padding:0 13px;border-radius:11px;background:var(--cover-chip);font-size:13.5px;font-weight:600;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .cpill b{font-weight:700;font-variant-numeric:tabular-nums}
